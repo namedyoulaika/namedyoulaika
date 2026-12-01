@@ -5,6 +5,10 @@
 
 Hello! I'm Minty! o n l y minty... /sil!
 
+I'm Transneutral, Agenderfluid, Poly, Pan, and uh skibidi rizz!
+
+MMY pronouns change a lot, but use They/It if you don't know what to refer to me as!
+
 I like uhhh Objectified!!
 
 <img width="235.5" height="369" alt="89ccac22dfcb220f0d6649dcdf0d4f41" src="https://github.com/user-attachments/assets/8d71cabf-85f6-4944-a33d-816477d88a1e" />
